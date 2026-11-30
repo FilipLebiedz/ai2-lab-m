@@ -1,0 +1,12 @@
+{
+  "todos": [
+    {
+      "title": "zadanie",
+      "deadline": "2026-12-12",
+      "completed": false,
+      "archived": false,
+      "id": "HfhcB8g7hHU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

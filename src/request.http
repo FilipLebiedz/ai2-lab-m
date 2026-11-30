@@ -1,0 +1,11 @@
+@baseUrl = http://localhost:54597/todos
+
+PUT {{baseUrl}}/UesY4UGOvTs
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}

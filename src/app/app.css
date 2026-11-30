@@ -1,0 +1,43 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.router-outlet {
+  flex: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+footer {
+  background-color: #263238;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+header {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 16px 24px;
+  text-align: center;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  grid-column: 2;
+}
