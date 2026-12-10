@@ -6,9 +6,23 @@ h2 {
   margin: 0 0 16px 0;
 }
 
-.title {
-  padding: 1px 10px;
-  flex: 1;
+.new-task {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.new-task mat-form-field {
+  width: 250px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
 }
 
 .tasks {
@@ -22,7 +36,13 @@ h2 {
   align-items: center;
   padding: 10px 25px;
   border: 1px solid black;
+  border-radius: 8px;
   background: white;
+}
+
+.title {
+  padding: 1px 10px;
+  flex: 1;
 }
 
 .deadline {
@@ -31,15 +51,16 @@ h2 {
 
 .deadline span {
   background: orange;
-  padding: 2px 2px;
+  padding: 4px 8px;
   border-radius: 10px;
   font-size: 0.9em;
 }
 
-.actions {
+.action {
   width: 80px;
   text-align: right;
 }
+
 .task.completed .title,
 .task.completed .deadline {
   text-decoration: line-through;

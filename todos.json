@@ -3,9 +3,29 @@
     {
       "title": "zadanie",
       "deadline": "2026-12-12",
+      "completed": true,
+      "archived": true,
+      "id": "HfhcB8g7hHU"
+    },
+    {
+      "title": "zad2",
       "completed": false,
       "archived": false,
-      "id": "HfhcB8g7hHU"
+      "id": "mfOQNP0Aljg"
+    },
+    {
+      "title": "zade",
+      "deadline": "2026-12-10",
+      "completed": true,
+      "archived": true,
+      "id": "umXh1Cs-yL4"
+    },
+    {
+      "title": "zad4",
+      "deadline": "2026-12-18",
+      "completed": false,
+      "archived": false,
+      "id": "5I_zo_Pyobs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

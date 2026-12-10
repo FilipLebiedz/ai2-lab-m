@@ -1,10 +1,25 @@
 import { Component } from '@angular/core';
 import {Tasks as TasksService} from '../tasks';
 import { Task } from "../task";
+import {MatIcon} from '@angular/material/icon';
+import {MatIconButton} from '@angular/material/button';
+import {DatePipe} from '@angular/common';
+import {MatCard, MatCardActions, MatCardHeader, MatCardSubtitle, MatCardTitle} from '@angular/material/card';
+import {MatCheckbox} from '@angular/material/checkbox';
 
 @Component({
   selector: 'app-archive',
-  imports: [],
+  imports: [
+    MatIcon,
+    MatIconButton,
+    DatePipe,
+    MatCard,
+    MatCardActions,
+    MatCardHeader,
+    MatCardSubtitle,
+    MatCardTitle,
+    MatCheckbox
+  ],
   templateUrl: './archive.html',
   styleUrl: './archive.css',
 })
